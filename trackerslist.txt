@@ -82,6 +82,7 @@ http://open.tracker.cl:1337/announce
 http://open.tracker.ink:6969/announce
 http://open.trackerlist.xyz:80/announce
 http://opentracker.91kf.top:16969/announce
+http://opentracker.lain.moscow:6969/announce
 http://openwrt.lingyurouqing.xyz:6969/announce
 http://p2p.0g.cx:6969/announce
 http://p4p.arenabg.com:1337/announce
@@ -115,6 +116,7 @@ http://shubt.net:2710/announce
 http://siwserver.duckdns.org:9900/announce
 http://smurfsoft.com:6969/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://supertracker.cc.cd:80/announce
 http://t-backup.213891.xyz:80/announce
 http://t.acg.rip:6699/announce
@@ -285,6 +287,7 @@ https://http1.torrust-tracker-demo.com:443/announce
 https://jvavav.com:443/announce
 https://k.avc.cx:443/announce
 https://k.avc.cx:443/announce.php
+https://lattice.peerrelay.workers.dev:443/announce
 https://mathkangaroo.jp:443/announce
 https://nextpt.net/Announce
 https://on.springsunday.net:443/announce
@@ -444,6 +447,7 @@ https://trackers.nekosunevr.co.uk:443/announce
 https://trackers.ptlsp.com:443/announce
 https://trackers.run:443/announce
 https://ttracker.just-h.party:443/announce
+https://tycho.sytes.net:443/announce
 https://wolf.parrot.run:443/announce
 https://wsad.run.place:443/announce
 https://www.peckservers.com:9443/announce
@@ -544,6 +548,7 @@ udp://ftp.pet:2710/announce
 udp://globalwave.no-ip.org:6969/announce
 udp://glotorrents.pw:6969/announce
 udp://hbsy.zhuqiy.eu.org:6666/announce
+udp://hidden.torrentonline.cc:42069/announce
 udp://hificode.in:6969/announce
 udp://htz3.noho.st:6969/announce
 udp://hz.is:1337/announce
@@ -650,6 +655,7 @@ udp://t.133335.xyz:6969/announce
 udp://t.overflow.biz:6969/announce
 udp://t.zerg.pw:6969/announce
 udp://t1.itrus.su:1212/announce
+udp://t1.torrentstream.org:2710/announce
 udp://t2.itrus.su:1212/announce
 udp://tamas3.ynh.fr:6969/announce
 udp://tcq.zhuqiy.eu.org:25091/announce
@@ -686,6 +692,7 @@ udp://tracker.004430.xyz:1337/announce
 udp://tracker.0x7c0.com:6969/announce
 udp://tracker.1048576.cn:17272/announce
 udp://tracker.1h.is:1337/announce
+udp://tracker.23794.top:6969/announce
 udp://tracker.4.babico.name.tr:3131/announce
 udp://tracker.6.babico.name.tr:6969/announce
 udp://tracker.alaskantf.com:6969/announce
@@ -702,6 +709,7 @@ udp://tracker.bluefrog.pw:2710/announce
 udp://tracker.bontal.net:6969/announce
 udp://tracker.breizh.pm:6969/announce
 udp://tracker.btsync.gq:233/announce
+udp://tracker.bunk.im:6969/announce
 udp://tracker.ccp.ovh:6969/announce
 udp://tracker.cloaka.xyz:1337/announce
 udp://tracker.cloudbase.store:1333/announce
@@ -725,6 +733,7 @@ udp://tracker.dump.cl:6969/announce
 udp://tracker.edkj.club:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 udp://tracker.farted.net:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 udp://tracker.filemail.com:6969/announce
 udp://tracker.flatuslifir.is:6969/announce
 udp://tracker.fnix.net:6969/announce
@@ -765,6 +774,7 @@ udp://tracker.okade.pro:1337/announce
 udp://tracker.ololosh.space:6969/announce
 udp://tracker.open-data.network:8888/announce
 udp://tracker.openbittorrent.com:6969/announce
+udp://tracker.openface.co:6969/announce
 udp://tracker.opentorrent.top:6969/announce
 udp://tracker.opentrackr.com:6969/announce
 udp://tracker.opentrackr.org:1337/announce
